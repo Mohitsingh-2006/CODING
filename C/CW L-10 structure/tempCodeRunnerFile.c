@@ -1,1 +1,0 @@
-  gets("arr[i].name");
